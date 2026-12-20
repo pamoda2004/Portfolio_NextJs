@@ -69,6 +69,53 @@ export const projects = [
 
     gallery: ["/images/yolo_1.png", "/images/yolo_3.png"],
   },
+    {
+    slug: "waterleak-sl",
+    title: "WaterLeak SL",
+    category: "Dashboard",
+    image: "/images/water.jpg",
+    description:
+      "An AI-powered water leakage reporting platform where citizens report public leaks with one photo and authorities get an explainable, ranked repair queue.",
+    role: "Team Lead & Full-Stack Developer",
+    timeline: "2026",
+    tools: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "PostGIS",
+      "JavaScript",
+      "Leaflet",
+      "Gemini API",
+      "scikit-learn",
+      "pytest"
+    ],
+    liveUrl: "https://github.com/pamoda2004/waterleak-sl",
+
+    overview:
+      "WaterLeak SL turns a single photograph of a public water leak into a located, validated and prioritised incident. Officers see a ranked \"Fix First\" queue with the reasons behind every ranking, repair crews receive work orders, and citizens can track their report in English, Sinhala or Tamil.",
+
+    problem:
+      "Water leaks are usually reported by phone with a verbal description. Officers get no photo, no exact location and no sense of severity, the same leak is reported many times, and citizens never learn whether it was fixed.",
+
+    solution:
+      "Built a photo-first workflow. A vision AI checks each photo and estimates severity, GPS and OpenStreetMap data locate the leak and add road and nearby hospital or school context, and PostGIS merges reports within 50 m. A weighted Priority Score ranks the queue, and the officer always makes the final decision.",
+
+    process: [
+      "Led a 7-member team using Scrum, with one Git branch per module and reviewed pull requests.",
+      "Built the PostgreSQL + PostGIS database layer and role-based authentication with password hashing, account lockout and session expiry.",
+      "Developed the staff dashboard with a Fix First queue, interactive map, work orders and statistics.",
+      "Integrated the Gemini vision API with a manual-review fallback so reports are never lost when the AI is unsure or unavailable.",
+    ],
+
+    results: [
+      "Implemented all 28 functional requirements from the approved project proposal.",
+      "77 automated tests passing on both SQLite and PostgreSQL + PostGIS.",
+      "Every priority score is stored with its reasons, and officer overrides are logged.",
+      "Mobile-first installable web app in three languages.",
+    ],
+
+    gallery: ["/images/water_1.png", "/images/water_2.png", "/images/water_3.png", ],
+  },
   {
     slug: "plant-ecommerce-platform",
 
